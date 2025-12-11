@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Dr Vhugala",
+        "surname": "Mathivha",
+        "date": "2025-12-10",
+        "status": "In",
+        "id": "8343eccc-1050-4541-812e-d6ec81a4d561",
+        "timestamp": "2025-12-10T22:59:44.908688"
+    },
+    {
+        "name": "Karabo",
+        "surname": "johns",
+        "date": "2025-12-10",
+        "status": "Half Day",
+        "id": "a39c2111-d07e-4670-94d6-b0f411f71361",
+        "timestamp": "2025-12-10T23:05:57.077985"
+    },
+    {
+        "name": "Mr Smith",
+        "surname": "Julia",
+        "date": "2025-12-10",
+        "status": "In",
+        "id": "22c23d12-a226-4c9a-85e0-0ee62b944454",
+        "timestamp": "2025-12-10T23:37:52.344681"
+    }
+]

@@ -1,0 +1,959 @@
+/* ========================================================== */
+/* ========= START OF GLOBAL AND BASE STYLING (App.js) =======*/
+/* ========================================================== */
+
+.App {
+    text-align: center;
+}
+
+/* Ensure the loading message is visible */
+.loading {
+    padding: 50px;
+    font-size: 1.5em;
+    color: #1a4d8c;
+}
+
+/* ========================================================== */
+/* ========= START OF STAFF DASHBOARD STYLING =================*/
+/* ========================================================== */
+
+/* --- Global Page Container (Reduced Top/Bottom Space) --- */
+.Staff-Dashboard {
+    /* Reduced vertical padding for a tighter fit */
+    padding: 10px 30px 20px 30px; 
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f9; /* Light background color */
+    min-height: 100vh;
+}
+
+/* --- Main Header Container (Horizontal Layout) --- */
+.dashboard-header {
+    display: flex; 
+    justify-content: space-between; /* Pushes logo section left and tabs section right */
+    align-items: center; /* Vertically centers both sections */
+    border-bottom: 2px solid #1a4d8c; 
+    padding-bottom: 5px; /* Minimal space between content and border line */
+    margin-bottom: 15px; /* Small space below the dividing line */
+}
+
+/* --- Wrapper for Logo and Slogan --- */
+.logo-slogan-section {
+    display: flex; 
+    flex-direction: column;
+}
+
+/* --- Logo and Title Alignment Section --- */
+.logo-section {
+    display: flex;
+    align-items: center; 
+    margin-bottom: 3px; /* Small space between logo/title and slogan */
+}
+
+/* --- Logo Styling (Fitted Size) --- */
+.app-logo {
+    height: 120px; /* Standard, fitted size */
+    margin-right: 15px; /* Space between logo and text */
+    display: block; 
+    padding-left: 26px;
+}
+
+/* --- Title Text --- */
+
+
+/* --- Slogan Styling --- */
+/* --- Slogan Styling --- */
+.slogan {
+    color: #1a4d8c;
+    font-size: 0.7em; 
+    /*font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;*/
+    margin-top: -15px; /* PULLS THE SLOGAN UP to close the gap */
+    margin-left: 0; 
+    padding: 0;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* --- Navigation Tabs Container --- */
+.navigation-tabs {
+    display: flex;
+    gap: 10px; /* Space between the tab buttons */
+}
+
+/* --- Navigation Tab Button Styling --- */
+.nav-tab {
+    padding: 8px 15px;
+    font-size: 0.9em;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    white-space: nowrap; 
+}
+
+/* Primary Button (Register Patient - Use Dark Blue) */
+.nav-tab.primary {
+    background-color: #1a4d8c; 
+    color: white;
+}
+
+.nav-tab.primary:hover {
+    background-color: #007bff; 
+}
+
+/* Secondary Buttons (The other three tabs) */
+.nav-tab.secondary {
+    background-color: #e6f7ff; 
+    color: #1a4d8c; 
+    border: 1px solid #007bff;
+}
+
+.nav-tab.secondary:hover {
+    background-color: #f0f8ff;
+}
+
+/* ========================================================== */
+/* ========= CONTENT LAYOUT (Actions & Metrics) ===============*/
+/* ========================================================== */
+
+.dashboard-content-layout {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px; 
+}
+
+/* --- Quick Actions Section --- */
+.quick-actions {
+    flex: 1; /* Allows this section to grow, but less than metrics */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.quick-actions h2 {
+    color: #444;
+    font-size: 1.5em;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    margin-top: 20px;
+}
+
+.action-btn {
+    padding: 12px 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Primary Action Button */
+.action-btn.primary {
+    background-color: #1a4d8c; 
+    color: white;
+}
+
+.action-btn.primary:hover {
+    background-color: #007bff;
+}
+
+/* Secondary Action Buttons */
+.action-btn.secondary {
+    background-color: #e6f7ff; 
+    color: #1a4d8c; 
+    border: 1px solid #007bff;
+}
+
+.action-btn.secondary:hover {
+    background-color: #f0f8ff;
+}
+
+/* --- Optimization Summary Metrics --- */
+.optimization-summary {
+    flex: 2; /* Allows metrics to take up more space than actions */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    margin-top: 0px; /* Removes space above metrics */
+}
+
+.optimization-summary h2 {
+    /* Same style as Quick Actions h2 */
+    color: #444;
+    font-size: 1.5em;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.metrics-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.metric-card {
+    background-color: #e6f7ff; 
+    padding: 15px;
+    border-radius: 6px;
+    flex-grow: 1;
+}
+
+.metric-card h4 {
+    color: #1a4d8c;
+    margin-bottom: 5px;
+    font-size: 1.1em;
+}
+
+.metric-card p {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #007bff;
+}
+
+/* ========================================================== */
+/* ========= SCHEDULE DETAIL STYLING ========================= */
+/* ========================================================== */
+
+.schedule-detail {
+    margin-top: 20px;
+}
+
+.schedule-detail h2 {
+    color: #1a4d8c;
+    margin-bottom: 15px;
+}
+
+.schedule-tables {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 20px;
+}
+
+.schedule-day-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.schedule-day-card h3 {
+    color: #444;
+    border-bottom: 1px dashed #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.schedule-day-card table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.schedule-day-card th, 
+.schedule-day-card td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.schedule-day-card th {
+    background-color: #f0f8ff; 
+    color: #1a4d8c;
+    font-weight: bold;
+}
+
+.assigned {
+    background-color: #e7ffe7; 
+    font-weight: 500;
+}
+
+.unassigned {
+    background-color: #ffe7e7; 
+    color: #888;
+}
+
+
+/* --- RESPONSIVENESS --- */
+@media (max-width: 900px) {
+    .dashboard-content-layout {
+        flex-direction: column;
+    }
+}
+
+/* ========================================================== */
+/* ========= NEW: TOP BODY CONTROLS STYLING =================*/
+/* ========================================================== */
+
+.top-body-controls {
+    display: flex; /* NEW: Enables flex properties */
+    justify-content: flex-start; /* NEW: Forces content to the left */
+
+    /* Provides clean spacing between the header and the first button */
+    padding: 15px 0 25px 0; 
+}
+
+/* Staff Console Button */
+.staff-console-btn {
+    padding: 10px 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    /* Using your primary color palette */
+    background-color: #1a4d8c; 
+    color: white;
+    margin-bottom: 0;
+}
+
+.staff-console-btn:hover {
+    background-color: #1a4d8c; /* Dark Blue on hover */
+}
+.capacity-table-container th, 
+.capacity-table-container td {
+    border: 2px solid #ccc; /* Darkened border for visibility */
+    padding: 12px;
+    text-align: center; /* Keeping cell content centered */
+}
+
+/* Also, ensure the table itself is using collapsed borders for a clean look */
+.capacity-table-container table {
+    width: 100%;
+    border-collapse: collapse; /* Essential for clean, single-line borders */
+    margin-top: 10px;
+    border: 1px solid #ccc; /* Optional: border around the entire table */
+}
+
+.capacity-table-container th {
+    background-color: #e6f7ff; /* Changed to a very light blue for contrast */
+    color: #1a4d8c; /* Ensures the label text is the requested dark blue */
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Remove zebra striping and set all rows to white */
+.capacity-table-container tr:nth-child(even) {
+    background-color: #fff; 
+}
+
+.capacity-table-container tr:nth-child(odd) {
+    background-color: #fff; 
+}
+
+.staff-capacity-table-section h2 {
+    color: #1a4d8c;
+    font-weight:900;
+    text-shadow: 2px 2px 3px rgba(137, 163, 202, 0.9);
+    font-size: 2em;
+    margin-top: 0px;
+}
+
+/* ========================================================== */
+/* ========= NEW: WALK-IN POLICY MESSAGE STYLING ============*/
+/* ========================================================== */
+
+.walk-in-policy-message {
+    background-color: #fff3cd; /* Soft Yellow/Alert background */
+    color: #856404; /* Dark text for readability */
+    border: 1px solid #ffeeba;
+    padding: 15px;
+    border-radius: 6px;
+    font-size: 1.05em;
+    font-style: italic;
+    margin-top: 10px; 
+    margin-bottom: 25px; /* Creates space between the policy and the table */
+}
+
+/* Ensure the bolded text within the paragraph stands out */
+.walk-in-policy-message strong {
+    font-weight: 700;
+}
+
+/* ========================================================== */
+/* ========= NEW: REGISTRATION PAGE STYLING =================*/
+/* ========================================================== */
+
+.registration-page-container {
+    padding: 40px;
+    max-width: 900px; /* Constrain the form width */
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.page-header {
+    display: flex;
+    align-items: center;
+    border-bottom: 3px solid #1a4d8c;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+}
+
+.page-header h1 {
+    color: #1a4d8c;
+    font-size: 2.2em;
+    margin-left: 20px;
+}
+
+.app-logo-small {
+    height: 40px; /* Smaller logo for the page header */
+}
+
+/* Form Styling */
+.patient-registration-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+legend {
+    color: #1a4d8c;
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.form-grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 5px;
+    font-size: 0.95em;
+}
+
+.patient-registration-form input,
+.patient-registration-form select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-submit-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.form-submit-actions .primary {
+    padding: 12px 25px;
+    font-size: 1.1em;
+    font-weight: bold;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form-submit-actions .primary:hover {
+    background-color: #1a4d8c;
+}
+
+.full-width {
+    grid-column: 1 / -1; /* Makes the address field span the entire row */
+}
+
+/* Update the existing .nav-tab rule to apply to the <a> tag rendered by <Link> */
+.navigation-tabs .nav-tab,
+.navigation-tabs a.nav-tab { /* Target both buttons and the Link component */
+    /* Ensure all existing button/link styling is here (padding, color, etc.) */
+    
+    /* === NEW: REMOVE UNDERLINE === */
+    text-decoration: none; 
+    /* ============================= */
+    
+    /* Example of existing styles you might have: */
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.2s;
+}
+
+/* Also ensure the primary color is applied without text-decoration */
+.navigation-tabs a.nav-tab.primary {
+    background-color: #1a4d8c; 
+    color: white;
+    text-decoration: none; /* Make doubly sure */
+}
+
+/* ========================================================== */
+/* ========= NEW: POPUP NOTIFICATION STYLING ================*/
+/* ========================================================== */
+
+.popup-notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    z-index: 1100; /* Above everything else */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    animation: slideIn 0.5s ease-out;
+}
+
+.popup-notification.success {
+    background-color: #4CAF50; /* Green */
+    color: white;
+}
+
+/* Keyframe for slide-in animation */
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* ========================================================== */
+/* ========= UPDATED BUTTON STYLING (For Link) ==============*/
+/* ========================================================== */
+
+/* Base style for both action buttons in the form (Apply to button and link) */
+.form-action-btn,
+a.form-action-btn { /* <-- Target both button tag AND Link (a tag) with this class */
+    padding: 12px 25px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border: none;
+    margin: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none; /* Crucial: Removes the underline from the Link */
+    transition: background-color 0.2s;
+    text-align: center; 
+    display: inline-block; /* Allows the link to be styled like a button */
+}
+
+/* Style for the Secondary (Cancel/Back) Link button */
+.form-submit-actions .secondary.form-action-btn,
+.form-submit-actions a.secondary.form-action-btn { /* <-- Explicitly target the Link */
+    background-color: #f0f0f0; 
+    color: #333; 
+    border: 1px solid #ccc;
+}
+
+.form-submit-actions .secondary.form-action-btn:hover,
+.form-submit-actions a.secondary.form-action-btn:hover {
+    background-color: #e0e0e0;
+}
+
+/* Styling for the secondary navigation tabs (Find File, Create Appointment, View Appointment) */
+
+.nav-tab.secondary,
+.navigation-tabs a.nav-tab.secondary { /* Targets both button tag and Link tag */
+    /* Light background color (based on your visual) */
+    background-color: #e0f7ff; /* A very light blue/cyan */
+    color: #1a4d8c; /* Dark blue text */
+    
+    /* === NEW: Dark Blue Border === */
+    border: 1px solid #1a4d8c; 
+    /* ============================== */
+    
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none; /* Keep Link underlines off */
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.nav-tab.secondary:hover,
+.navigation-tabs a.nav-tab.secondary:hover {
+    background-color: #b3e5fc; /* Slightly darker on hover */
+    /* border-color remains the same */
+}
+
+/* ========================================================== */
+/* ========= FIND FILE PAGE STYLING =========================*/
+/* ========================================================== */
+
+.patient-search-form {
+    margin-bottom: 30px;
+}
+
+.form-group-inline {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.form-group-inline label {
+    font-weight: bold;
+    color: #1a4d8c;
+}
+
+.form-group-inline input {
+    flex-grow: 1; /* Allows the input field to take up most of the space */
+    padding: 10px;
+}
+
+.error-message {
+    color: red;
+    font-weight: bold;
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid red;
+    background-color: #ffe0e0;
+    border-radius: 5px;
+}
+
+.patient-result-card {
+    margin-top: 30px;
+    padding: 25px;
+    border: 2px solid #1a4d8c;
+    border-radius: 10px;
+    background-color: #f0f8ff;
+}
+
+.patient-result-card h3 {
+    color: #1a4d8c;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.result-details p {
+    margin: 8px 0;
+    font-size: 1.1em;
+}
+
+.reg-date {
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 15px;
+}
+
+/* --- APPOINTMENT VIEW STYLES --- */
+
+/* Ensures the table container is centered and takes up space */
+.view-appointments-content {
+    width: 90%; /* Adjust width as needed */
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9; /* Light background for the content area */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Style for the table itself */
+.appointment-table-container table {
+    width: 100%;
+    border-collapse: collapse; /* Essential for clean borders */
+    margin-top: 20px;
+    font-size: 0.95em;
+    background-color: white; /* Table background */
+}
+
+/* Table Header (<thead>) styling */
+.appointment-table-container thead th {
+    background-color: #007bff; /* Primary blue header background */
+    color: white;
+    padding: 12px 15px;
+    text-align: left;
+    border: 1px solid #0056b3; /* Darker border for contrast */
+}
+
+/* Table Rows (<tbody> <tr>) styling */
+.appointment-table-container tbody td {
+    padding: 10px 15px;
+    border: 1px solid #ddd; /* Light gray border for separation */
+    vertical-align: top; /* Align content to the top of the cell */
+}
+
+/* Zebra Striping (Alternating Row Colors) for Readability */
+.appointment-table-container tbody tr:nth-child(even) {
+    background-color: #f2f2f2; /* Very light gray for even rows */
+}
+
+.appointment-table-container tbody tr:hover {
+    background-color: #e0f0ff; /* Light blue on hover for interactive feel */
+}
+
+/* Specific styling for the Patient Column */
+.appointment-table-container .patient-col {
+    width: 25%; /* Give patient name some priority */
+    font-weight: bold;
+}
+
+/* Specific styling for the Details Column */
+.appointment-table-container .details-col p {
+    margin: 3px 0; /* Tighten up spacing within the details cell */
+    line-height: 1.4;
+}
+.appointment-table-container .details-col strong {
+    font-weight: 600; /* Bolder key names */
+    color: #333;
+}
+.appointment-table-container .details-col small {
+    color: #6c757d; /* Muted color for contact info */
+}
+
+/* No Appointments Message Style */
+.no-appointments-message {
+    text-align: center;
+    padding: 40px;
+    border: 1px dashed #007bff;
+    border-radius: 5px;
+    margin-top: 20px;
+    background-color: #e9f7ff;
+}
+.no-appointments-message p {
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Back Button Style for alignment */
+.view-appointments-content .back-button {
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+/* Find this section in your App.css */
+.app-logo-small {
+    /* Change these values: */
+    width: 80px;   /* WAS: Maybe 40px or 50px */
+    height: 70px;  /* WAS: Maybe 40px or 50px */
+    margin-left: 20px;
+    border-radius: 4px; /* Optional: adds rounded corners */
+}
+
+/* --- BUTTON STYLES (Add this section or modify existing button styles) --- */
+
+/* Target the Staff Console button specifically */
+.staff-console-btn {
+    text-decoration: none; /* <-- THIS REMOVES THE UNDERLINE */
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    display: inline-block; /* Essential if it's a Link/Anchor */
+}
+
+/* Ensure the primary button color applies to the Link tag */
+.staff-console-btn.primary {
+    background-color: #1a4d8c;
+    color: white;
+    border: 1px solid #1a4d8c;
+}
+
+.staff-console-btn.primary:hover {
+    background-color: #0056b3;
+   
+}
+
+/* Style to make placeholder rows look neat and empty */
+.capacity-table-container .placeholder-row {
+    height: 40px; /* Give the row some height */
+    background-color: #fcfcfc; /* Very light background */
+    opacity: 0.7;
+}
+
+/* Make the placeholder text transparent to hide the "—" */
+.capacity-table-container .placeholder-row td {
+    color: transparent;
+    border-bottom: 1px solid #eee; /* Light border separator */
+}
+
+/* Keep the row itself visible (optional, only needed if you want borders) */
+.capacity-table-container .placeholder-row td:empty {
+    /* If the cells are truly empty, this ensures the border is still drawn */
+    border: 1px solid #eee; 
+}
+
+/* New style for low remaining capacity (less than 10) */
+.capacity-table-container .status-low-capacity {
+    font-weight: bold;
+    color: darkred;
+    background-color: #ffe0e0; /* light red background */
+}
+
+/* Styling for the Cancel/Delete Button */
+.action-btn.error {
+    background-color: #dc3545; /* Red */
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.2s;
+}
+
+.action-btn.error:hover {
+    background-color: #c82333; /* Darker Red on hover */
+}
+
+/* Optional: Style for the status messages */
+.status-message {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.status-message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.status-message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* --- Global Container Styling --- */
+/* This section sets the default page background and centering for your application's components */
+.app-container {
+    background-color: #f0f2f5; /* Use your desired background color (light gray is common) */
+    min-height: 100vh; /* Ensures the background covers the whole viewport */
+    padding: 20px;
+}
+
+/* --- View Appointments Specific Styles (To organize the content) --- */
+.view-appointments-page {
+    max-width: 1000px; /* Optional: Sets a max width for content */
+    margin: 0 auto; /* Centers the content block */
+    padding: 20px;
+    background-color: white; /* NOTE: Setting this to white inside the container gives it a "card" effect */
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+/* Ensure the table is properly styled */
+.appointment-list-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.appointment-list-container th, 
+.appointment-list-container td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.appointment-list-container th {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Styling for small logos on internal pages (like console, view appointments) */
+.app-logo-small {
+    height: 100px; /* Adjust size as needed */
+    width: 120px;
+    margin-right: 15px;
+}
+
+/* Container for logo and title to align them horizontally */
+.logo-title-section {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px; /* Space below the header content */
+}
+
+/* Ensure the main page header is styled */
+.page-header {
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+/* Override padding for internal page headers if needed */
+.appointment-header {
+    padding-top: 0;
+}
+
+/* --- Styling for the 2-Column Details Table --- */
+.appointment-details-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.details-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.details-table th {
+    background-color: #f8f9fa; /* Light header background */
+    color: #333;
+    padding: 12px;
+    text-align: left;
+    border-bottom: 2px solid #ddd;
+}
+
+.details-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #eee; /* Subtle row separation */
+    vertical-align: top;
+}
+
+.details-table tr:last-child td {
+    border-bottom: none;
+}
+
+.page-header h2 {
+    color: #1a4d8c;
+    margin: 0;
+    font-size: 1.8em;
+}
+
+/* ========================================================== */
+/* ========= CRITICAL FIX: STANDARDIZED SECONDARY STYLE =====*/
+/* ========================================================== */
+
+
